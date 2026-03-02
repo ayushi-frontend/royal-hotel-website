@@ -1,0 +1,453 @@
+*{
+    margin: 0;padding: 0;
+}
+.main-div{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+
+}
+.navbar{
+    padding: 15px 70px;
+    background-color: #262626;
+    display: flex;
+    flex-direction: row;
+    align-items: centre;
+    justify-content: space-between;
+}
+.nav-logo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 30%;
+}
+.logo{
+    width: 10%;
+}
+.hotel-name{
+    font-size: 36px;
+    font-family: "Dancing Script", cursive;
+    color: #d7b271;
+}
+.nav-content{
+    display: flex;
+    flex-direction: row;
+    color:white;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+.nav-content1{
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+    color: white;
+    text-decoration: none;
+   
+}
+.nav-content1:hover{
+    color: #d7b271;
+    transition: 0.3s;
+}
+.bi-list{
+   display: flex;
+   font-size: 30px;
+   color: white;
+   align-items: center;
+   justify-content: center;
+   border: 1px solid white;
+   padding: 10px;
+}
+
+.hotel-welcome-main{
+    display: flex;
+    flex-direction: row;
+    padding: 20px 40px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.hotel-image{
+   width: 50%;
+}
+.hotel-photo{
+   width: 100%;
+}
+.hotel-welcome{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+
+}
+.hotel-welcome h3{
+   padding-top: 30px;
+   padding-bottom: 30px;
+   font-family: 'Raleway', sans-serif;
+   font-size: 15px;
+   font-weight: 300;
+}
+.welcome-underline{
+   border-bottom: 2px solid #d7b271;
+}
+.hotel-welcome h1{
+    font-family: 'Raleway', sans-serif;
+    font-size: 34px;
+    font-weight: 500;
+ }
+ .hotel-welcome p{
+    font-size: 15px;
+    font-weight: 100;
+    color:grey;
+    font-family: 'Raleway', sans-serif;
+    line-height: 1.3;
+    letter-spacing: 1px;
+ }
+ .Location{
+    padding-top: 50px;
+    padding-left: 20px;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+ }
+ .hotel-location{
+    color:#d7b271;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: 'Raleway', sans-serif;
+ }
+ .bi-geo-alt-fill{
+   font-size: 50px;
+ }
+ .hotel-location:hover{
+    color:black;
+    transition: 0.5s;
+ }
+ .contact-no{
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    background-color: #d7b271;
+    color: white;
+ }
+ .contact-no h1{
+    font-size: 34px;
+    font-weight: 400;
+    word-spacing: 2px;
+    font-family: 'Open Sans', sans-serif;
+ }
+ .information{
+    background-color:#262626;
+    padding: 70px 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:center;
+    color: white;
+    gap: 10px;
+ }
+ .address{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+ }
+ .contact-detail{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    align-items: center;
+    justify-content: center;
+ }
+ .info-add{
+    color: #d7b271;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+ }
+ .info-name{
+    color:#959090;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+    padding-top: 20px;
+    padding-bottom: 20px;
+ }
+ .info-h-no{
+    color:#959090;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+    padding-bottom: 20px;
+ }
+ .info-area{
+    color:#959090;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+ }
+ .con-contact{
+    color: #d7b271;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+ }
+ .con-no{
+    color:#959090;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+    padding-top: 20px;
+    padding-bottom: 20px;
+ }
+ .con-email{
+    color:#959090;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Raleway', sans-serif;
+    padding-bottom: 20px;
+ }
+ .footer{
+    background-color: #d7b271;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+ }
+ .footer-content{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+ }
+ .footer-icon{
+   display: flex;
+   flex-direction: row;
+   font-size: 25px;
+   gap: 40px;
+   color: white;
+ }
+ .footer-content p{
+   color: white;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 1px;
+    line-height:1.4;
+ }
+ .footer-content h5{
+   color: white;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: 'Raleway', sans-serif;
+    letter-spacing: 1px;
+    line-height:1.4;
+ }
+ .Default-props:hover{
+    color: black;
+ }
+ /* first page end */
+ /*ROOMS START*/
+ .heading{
+   padding: 20px;
+}
+.heading-name{
+   font-family: "Cinzel", serif;
+   letter-spacing: 1px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #777777;
+   font-size: 36px;
+   font-weight: 300;
+}
+.rooms{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 70px;
+   padding-right: 70px;
+
+}
+.rooms-img{
+   width: 32%;
+}
+.rooms2{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 70px;
+   padding-right: 70px;
+
+}
+.rooms2-img{
+   width: 32%;
+}
+.heading2-name{
+   font-family: "Cinzel", serif;
+   letter-spacing: 1px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #777777;
+   font-size: 36px;
+   font-weight: 300;
+   padding-top: 20px;
+   padding-bottom: 20px;
+}
+.delux-rooms{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 70px;
+   padding-right: 70px;
+
+}
+.d-rooms-img{
+   width: 32%;
+}
+.heading3-name{
+   font-family: "Cinzel", serif;
+   letter-spacing: 1px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #777777;
+   font-size: 36px;
+   font-weight: 300;
+   padding-top: 20px;
+   padding-bottom: 20px;
+}
+.suite-rooms{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 70px;
+   padding-right: 70px;
+
+}
+.s-rooms-img{
+   width: 32%;
+}
+/* ROOMS END */
+/* BANQUET AND CONFERENCE START */
+.banquet-and-conference{
+   padding: 20px;
+}
+.banquet-name{
+   font-family: "Cinzel", serif;
+   letter-spacing: 1px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #777777;
+   font-size: 36px;
+   font-weight: 300;
+}
+.conference1{
+   display: flex;
+   flex-direction: row;
+   align-items:flex-start;
+   justify-content:flex-start;
+   padding-right:20px;
+   gap: 20px;
+
+}
+.c-room1{
+   width: 32%;
+}
+.conference2{
+   display: flex;
+   flex-direction: row;
+   align-items:flex-start;
+   justify-content:flex-start;
+   padding-right: 20px;
+   gap: 20px;
+
+}
+.c-room2{
+   width: 32%;
+}
+.conference3{
+   display: flex;
+   flex-direction: row;
+   align-items:flex-end;
+   justify-content:flex-end;
+   padding-right: 20px;
+   gap: 20px;
+
+}
+.c-room3{
+   width: 32%;
+}
+/* BENQUET AND CONFERENCE END */
+/* RESTURANT START */
+.resturant{
+   padding: 20px;
+}
+.rest-name{
+   font-family: "Cinzel", serif;
+   letter-spacing: 1px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #777777;
+   font-size: 36px;
+   font-weight: 300;
+}
+.card-and-photos{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding: 20px;
+}
+.card{
+   width: 40%;
+   background-color: #d7b271;
+}
+.photos{
+   width: 60%; 
+}
+.rest-image{
+   width: 100%;
+}
+.menuchart1{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: space-between;
+   padding-left: 20px;
+   padding-right: 20px;
+}
+.menuchart2{
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: flex-start;
+   padding-left: 20px;
+   padding-right: 20px;
+   gap: 20px;
+}
+.menu1{
+   width: 24%;
+   border: none;
+   border-radius: 10px;
+}
+.menu2{
+   width: 24%;
+   border: none;
+   border-radius: 10px; 
+}
+.bi-list{
+   display: none;
+}
